@@ -7,7 +7,7 @@ import org.springframework.web.bind.annotation.RestController;
 //@Controller // use to transfer the layout of page as component
 public class HomeController {
 
-    @RequestMapping("/home")
+    @RequestMapping("/")
 //    @ResponseBody // with @Controller use this to return the data not page
     public String greet(){
         return "Welcome to Weather Application !!";
